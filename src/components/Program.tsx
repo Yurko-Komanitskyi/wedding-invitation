@@ -25,14 +25,11 @@ const schedule = [
 
 export default function Program() {
   return (
-    <section className="relative">
-      {/* Diagonal top */}
-      <div
-        className="bg-cream"
-        style={{ height: '5rem', clipPath: 'polygon(0 0, 100% 0, 100% 0, 0 100%)' }}
-      />
+    <section className="relative bg-sky">
+      {/* Cream entry triangle */}
+      <div className="bg-cream" style={{ height: '5rem', clipPath: 'polygon(0 0, 100% 0, 0 100%)' }} />
 
-      <div className="bg-sky pb-24 px-6 md:px-14 lg:px-20" style={{ marginTop: '-1px' }}>
+      <div className="pb-24 px-6 md:px-14 lg:px-20">
 
         {/* Title */}
         <FadeUp className="flex flex-col items-end pb-12 pt-6">
@@ -72,14 +69,8 @@ export default function Program() {
 
       </div>
 
-      {/* Diagonal sky → cream */}
-      <div className="relative" style={{ height: '5rem' }}>
-        <div className="absolute inset-0 bg-sky" />
-        <div
-          className="absolute inset-0 bg-cream"
-          style={{ clipPath: 'polygon(0 100%, 100% 0, 100% 100%)' }}
-        />
-      </div>
+      {/* Cream exit triangle */}
+      <div className="bg-cream" style={{ height: '5rem', clipPath: 'polygon(0 100%, 100% 0, 100% 100%)' }} />
 
     </section>
   )

@@ -60,7 +60,6 @@ export default function Hero() {
                         fontSize: 'clamp(2.8rem, 5vw, 4.5rem)', color: '#2a2a2a' }}>
               15 серпня
             </p>
-            <p className="text-[12px] tracking-[0.2em] text-stone-400 font-light mb-3 uppercase">у</p>
             <p className="text-[13px] tracking-[0.45em] text-stone-700 uppercase font-light mb-10">
               поблизу м. Болехів
             </p>

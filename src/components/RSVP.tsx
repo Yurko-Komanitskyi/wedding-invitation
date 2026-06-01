@@ -112,7 +112,7 @@ export default function RSVP() {
 
         {status === 'success' ? (
           <FadeUp className="text-center py-16">
-            <p className="font-script text-[4rem] text-sky mb-4">Дякуємо!</p>
+            <p className="text-sky mb-4" style={{ fontFamily: 'var(--font-display)', fontWeight: 300, fontStyle: 'italic', fontSize: 'clamp(2.5rem,8vw,4rem)' }}>Дякуємо!</p>
             <p className="text-[14px] font-light text-stone-500">
               До зустрічі поблизу Болехова
             </p>
@@ -199,11 +199,6 @@ export default function RSVP() {
                 </p>
               )}
 
-              {SCRIPT_URL === 'YOUR_GOOGLE_APPS_SCRIPT_URL_HERE' && (
-                <p className="text-center text-[11px] text-stone-400 font-light border border-stone-200 rounded-lg py-3 px-4">
-                  Форма ще не підключена до Google Sheets — дивись apps-script.js
-                </p>
-              )}
 
             </form>
           </FadeUp>

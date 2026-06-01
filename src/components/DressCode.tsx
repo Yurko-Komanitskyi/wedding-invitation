@@ -62,14 +62,11 @@ export default function DressCode() {
   const casualItems  = gender === 'her' ? herCasual  : himCasual
 
   return (
-    <section className="relative">
-      {/* Diagonal cream → sky */}
-      <div
-        className="bg-cream"
-        style={{ height: '5rem', clipPath: 'polygon(0 0, 100% 0, 100% 100%, 0 0)' }}
-      />
+    <section className="relative bg-sky">
+      {/* Cream entry triangle */}
+      <div className="bg-cream" style={{ height: '5rem', clipPath: 'polygon(0 0, 100% 0, 100% 100%)' }} />
 
-      <div className="bg-sky pb-24 px-6 md:px-14 lg:px-20" style={{ marginTop: '-1px' }}>
+      <div className="pb-24 px-6 md:px-14 lg:px-20">
 
         {/* Title */}
         <FadeUp className="pt-6 pb-10">
@@ -143,12 +140,8 @@ export default function DressCode() {
 
       </div>
 
-      {/* Diagonal sky → cream */}
-      <div className="relative" style={{ height: '5rem' }}>
-        <div className="absolute inset-0 bg-sky" />
-        <div className="absolute inset-0 bg-cream"
-          style={{ clipPath: 'polygon(0 100%, 100% 0, 100% 100%)' }} />
-      </div>
+      {/* Cream exit triangle */}
+      <div className="bg-cream" style={{ height: '5rem', clipPath: 'polygon(0 100%, 100% 0, 100% 100%)' }} />
     </section>
   )
 }
