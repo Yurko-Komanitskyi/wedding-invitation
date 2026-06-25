@@ -51,11 +51,21 @@ export default function ImportantInfo() {
               >
                 Подарунки
               </p>
-              <p className="text-[16px] font-light text-stone-800 leading-relaxed">
+              <p className="text-[16px] font-light text-stone-800 leading-relaxed mb-5">
                 Ми з радістю та вдячністю приймемо ваші привітання
-                та подарунки. А щоб ми могли ідеально все організувати —
-                будь ласка, заповніть форму нижче.
+                та подарунки. Якщо шукаєте ідею — ми підготували вішлист.
               </p>
+              <a
+                href="https://wishlist-88d58.web.app/vtZEa2ymaObJDA1182sYPFaoKhQ2/MLeP0LpVpisquf7LbxE1/d9b78866-040d-4bce-97d3-8f34f24f902b"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 px-5 py-2.5 bg-white/50 hover:bg-white/80 border border-white/60 rounded-lg text-[12px] tracking-[0.35em] uppercase font-light text-stone-700 transition-all"
+              >
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
+                  <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+                </svg>
+                Наш вішлист
+              </a>
             </div>
           </div>
         </FadeUp>
