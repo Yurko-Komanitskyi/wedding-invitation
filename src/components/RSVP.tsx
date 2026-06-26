@@ -96,7 +96,7 @@ export default function RSVP() {
           </h2>
           <p className="text-[14px] font-light text-stone-500">
             Просимо відповісти до{' '}
-            <strong className="font-medium text-sky">20 червня 2026</strong>
+            <strong className="font-medium text-sky">30 червня 2026</strong>
           </p>
         </FadeUp>
 
